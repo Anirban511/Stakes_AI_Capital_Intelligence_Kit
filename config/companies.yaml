@@ -1,0 +1,95 @@
+# Phase 0 CANDIDATE universe (13). Final V1 universe (8–12) is chosen from probe evidence
+# in reports/source_coverage_plan.md. CIKs verified against sec.gov/files/company_tickers.json
+# on 2026-12-21. value_chain_tags use ANALYST_PLAYBOOK.md §4 roles; a company may have several.
+
+companies:
+  - id: msft
+    name: Microsoft
+    ticker: MSFT
+    cik: 789019
+    value_chain_tags: [cloud_hyperscaler, ai_application, model_developer_investor]
+    rationale: Largest enterprise AI distribution (Azure, Copilot); major capex disclosures; OpenAI partner.
+
+  - id: amzn
+    name: Amazon
+    ticker: AMZN
+    cik: 1018724
+    value_chain_tags: [cloud_hyperscaler, semiconductor_designer]
+    rationale: AWS is the largest cloud; custom silicon (Trainium); Anthropic investor; capex includes non-AI logistics — a key comparability caveat.
+
+  - id: googl
+    name: Alphabet
+    ticker: GOOGL
+    cik: 1652044
+    value_chain_tags: [cloud_hyperscaler, model_developer, semiconductor_designer]
+    rationale: Model developer (Gemini) + cloud + TPUs; Anthropic investor; vertically integrated case.
+
+  - id: meta
+    name: Meta Platforms
+    ticker: META
+    cik: 1326801
+    value_chain_tags: [model_developer, ai_application]
+    rationale: Very large AI capex without a public cloud business — monetisation is indirect (ads), which tests the proxy framework.
+
+  - id: orcl
+    name: Oracle
+    ticker: ORCL
+    cik: 1341439
+    value_chain_tags: [cloud_hyperscaler, data_centre_operator]
+    rationale: Fast-growing AI cloud capacity backed by large contract backlog and debt; May fiscal year end.
+
+  - id: nvda
+    name: NVIDIA
+    ticker: NVDA
+    cik: 1045810
+    value_chain_tags: [semiconductor_designer, networking_interconnect]
+    rationale: Primary seller of AI accelerators — the revenue side of hyperscaler capex; late-January fiscal year end.
+
+  - id: amd
+    name: AMD
+    ticker: AMD
+    cik: 2488
+    value_chain_tags: [semiconductor_designer]
+    rationale: Second-source accelerator vendor; contrast with NVIDIA.
+
+  - id: avgo
+    name: Broadcom
+    ticker: AVGO
+    cik: 1730168
+    value_chain_tags: [semiconductor_designer, networking_interconnect]
+    rationale: Custom AI ASICs and data-centre networking; large acquisition (VMware) affects comparability.
+
+  - id: mu
+    name: Micron
+    ticker: MU
+    cik: 723125
+    value_chain_tags: [memory_storage]
+    rationale: HBM memory supplier — tests whether AI demand reaches the memory layer.
+
+  - id: crwv
+    name: CoreWeave
+    ticker: CRWV
+    cik: 1769628
+    value_chain_tags: [data_centre_operator, cloud_hyperscaler]
+    rationale: GPU-cloud pure play financed heavily with debt; short public history (IPO 2025).
+
+  - id: ant
+    name: Anthropic
+    ticker: ANT
+    cik: 2130357
+    value_chain_tags: [model_developer, ai_application]
+    rationale: Model developer, public since Nov 2026 (IPO case study); very short filing history.
+
+  - id: tsm
+    name: TSMC
+    ticker: TSM
+    cik: 1046179
+    value_chain_tags: [semiconductor_foundry]
+    rationale: Manufactures most AI accelerators; foreign private issuer (20-F, IFRS, TWD) — expected comparability problem.
+
+  - id: eqix
+    name: Equinix
+    ticker: EQIX
+    cik: 1101239
+    value_chain_tags: [data_centre_operator]
+    rationale: Listed colocation operator (REIT) — alternative data-centre representative if TSMC is excluded.

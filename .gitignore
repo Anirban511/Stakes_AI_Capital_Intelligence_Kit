@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Environments
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Data: raw provider payloads and local warehouse are never committed.
+# SEC data is public-domain, but caches are large and reproducible from code.
+data/
+*.duckdb
+*.duckdb.wal

@@ -1,0 +1,21 @@
+# Core ML experiments
+scikit-learn>=1.5,<2
+xgboost>=2.1,<4
+pandas>=2.2,<4
+numpy>=1.26,<3
+scipy>=1.13,<2
+joblib>=1.4,<2
+
+# NLP: pretrained financial transformer and embeddings
+transformers>=4.45,<6
+torch>=2.3,<3
+sentence-transformers>=3.0,<6
+accelerate>=1.0,<2
+
+# Structured LLM extraction (provider SDK is optional/configurable)
+openai>=1.50,<3
+pydantic>=2.8,<3
+
+# Experiment and reporting support
+matplotlib>=3.9,<4
+seaborn>=0.13,<1

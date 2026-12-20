@@ -1,0 +1,51 @@
+# Standard metric -> candidate XBRL tags, in preference order.
+# Companies use different tags for the same concept and switch tags over time
+# (e.g. ASC 606 moved many filers from SalesRevenueNet/Revenues to RevenueFromContractWith...).
+# The probe records EVERY tag found, so Phase 3 can build an explicit, dated mapping.
+# period_type: duration (income/cash-flow statement) or instant (balance sheet).
+
+metrics:
+  revenue:
+    period_type: duration
+    us-gaap: [RevenueFromContractWithCustomerExcludingAssessedTax, Revenues, SalesRevenueNet,
+              RevenueFromContractWithCustomerIncludingAssessedTax]
+    ifrs-full: [Revenue]
+  operating_income:
+    period_type: duration
+    us-gaap: [OperatingIncomeLoss]
+    ifrs-full: [ProfitLossFromOperatingActivities]
+  net_income:
+    period_type: duration
+    us-gaap: [NetIncomeLoss]
+    ifrs-full: [ProfitLoss]
+  rd_expense:
+    period_type: duration
+    us-gaap: [ResearchAndDevelopmentExpense, ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost]
+    ifrs-full: [ResearchAndDevelopmentExpense]
+  operating_cash_flow:
+    period_type: duration
+    us-gaap: [NetCashProvidedByUsedInOperatingActivities,
+              NetCashProvidedByUsedInOperatingActivitiesContinuingOperations]
+    ifrs-full: [CashFlowsFromUsedInOperatingActivities]
+  capex_cash:
+    period_type: duration
+    us-gaap: [PaymentsToAcquirePropertyPlantAndEquipment, PaymentsToAcquireProductiveAssets]
+    ifrs-full: [PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities]
+  finance_lease_principal_payments:
+    period_type: duration
+    us-gaap: [FinanceLeasePrincipalPayments]
+    ifrs-full: []
+  depreciation_amortization:
+    period_type: duration
+    us-gaap: [DepreciationDepletionAndAmortization, DepreciationAmortizationAndAccretionNet,
+              DepreciationAndAmortization, Depreciation]
+    ifrs-full: [DepreciationAndAmortisationExpense]
+  cash_and_equivalents:
+    period_type: instant
+    us-gaap: [CashAndCashEquivalentsAtCarryingValue,
+              CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents]
+    ifrs-full: [CashAndCashEquivalents]
+  long_term_debt:
+    period_type: instant
+    us-gaap: [LongTermDebt, LongTermDebtNoncurrent, LongTermDebtAndCapitalLeaseObligations]
+    ifrs-full: [NoncurrentPortionOfNoncurrentBondsIssued]
